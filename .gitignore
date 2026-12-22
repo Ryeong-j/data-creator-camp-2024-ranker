@@ -1,0 +1,52 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── OS·편집기 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── 비밀값 ──
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# ── 대회 데이터·결과물 (재배포하지 않음) ──
+data/
+DATA/
+NEWDATA/
+NEWDATA3/
+model_sb/
+1번 문제/
+2번 문제/
+3번 문제/
+랭커 문제/
+*.jpg
+*.jpeg
+*.png
+*.json
+*.xlsx
+*.csv
+*.zip
+
+# ── 모델 가중치 ──
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# README·문서용 이미지는 docs/ 아래에 두면 올라간다
+!docs/**/*.png
+!docs/**/*.jpg
